@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>تعاون بسيط مع المدربات | أكاديمية دنيا</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Tahoma,"Segoe UI",Arial,sans-serif;background:#f2f2f2;color:#111;line-height:1.8}
+.wrap{max-width:720px;margin:0 auto;padding:18px}
+.hero{background:#111;color:#fff;border-radius:28px;padding:30px 24px;text-align:center}
+.hero small{color:#ff4b52;font-weight:700}
+.hero h1{font-size:30px;margin:6px 0 4px}
+.hero p{color:#ccc;font-size:15px}
+.card{background:#fff;border-radius:24px;padding:22px;margin-top:16px;border:1px solid #e6e6e6}
+.card h2{font-size:21px;margin-bottom:12px}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pack{border:2px solid #e6e6e6;border-radius:18px;padding:14px 6px;text-align:center}
+.pack.b{background:#111;color:#fff;border-color:#111}
+.pack b{display:block;font-size:17px}
+.pack span{display:block;color:#e8232b;font-weight:700;font-size:20px}
+.pack em{font-style:normal;font-size:12px;color:#888}
+.note{margin-top:10px;font-size:14px;color:#555;text-align:center}
+label{display:block;font-weight:700;margin:14px 0 6px;font-size:15px}
+input,select,textarea{width:100%;padding:13px;border:1.5px solid #d6d6d6;border-radius:14px;font:inherit;background:#fff}
+input:focus,select:focus{outline:none;border-color:#e8232b}
+.ltr{direction:ltr;text-align:right}
+.err{color:#e8232b;font-size:13px;display:none;margin-top:4px}
+.bad input,.bad select{border-color:#e8232b}.bad .err{display:block}
+ol.t{padding-right:22px}ol.t li{margin:10px 0;padding-right:4px}
+.tag{display:inline-block;background:#fdecec;color:#c0171e;border-radius:20px;padding:0 10px;font-size:12px;font-weight:700;margin-right:6px}
+.chk{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-weight:700}
+.chk input{width:22px;height:22px;margin-top:4px;flex:none}
+button{width:100%;margin-top:20px;background:#e8232b;color:#fff;border:0;border-radius:40px;padding:16px;font:inherit;font-weight:700;font-size:18px;cursor:pointer}
+button:disabled{opacity:.6}
+.coach{text-align:center}
+.pill{display:inline-block;background:#fdecec;color:#8a1230;border-radius:20px;padding:2px 12px;font-size:13px;margin:3px;font-weight:700}
+.ok{display:none;text-align:center;padding:30px 10px}.ok h2{color:#e8232b}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero"><small>أكاديمية دنيا</small><h1>تعاون بسيط مع المدربات</h1><p>اتفاق حجز مكتب في الأكاديمية</p></div>
+
+<div class="card"><h2>باقات حجز المكتب</h2>
+<div class="packs">
+<div class="pack"><b>8 ساعات</b><span>5,000 دج</span><em>في الشهر</em></div>
+<div class="pack b"><b>15 ساعة</b><span>10,000 دج</span><em>في الشهر</em></div>
+<div class="pack"><b>30 ساعة</b><span>23,000 دج</span><em>في الشهر</em></div>
+</div><p class="note">الدفع مسبق قبل بداية كل شهر</p></div>
+
+<div id="formArea">
+<form id="f" class="card" novalidate>
+<h2>معلوماتكِ</h2>
+<div class="fld"><label>الاسم الكامل</label><input id="name" autocomplete="name" required><div class="err">يرجى كتابة الاسم الكامل</div></div>
+<div class="fld"><label>الهاتف / واتساب</label><input id="phone" type="tel" class="ltr" autocomplete="tel" required><div class="err">يرجى كتابة رقم هاتف صحيح</div></div>
+<div class="fld"><label>البريد الإلكتروني</label><input id="email" name="email" type="email" class="ltr" autocomplete="email" required><div class="err">يرجى كتابة بريد إلكتروني صحيح</div></div>
+<div class="fld"><label>الولاية</label><input id="wilaya" autocomplete="address-level1" required><div class="err">يرجى كتابة الولاية</div></div>
+<div class="fld"><label>العنوان</label><input id="address" autocomplete="street-address" required><div class="err">يرجى كتابة العنوان كاملاً</div></div>
+<div class="fld"><label>التخصص</label><input id="field" required><div class="err">يرجى كتابة تخصصك</div></div>
+<div class="fld"><label>رقم السجل التجاري أو بطاقة المقاول</label><input id="registry" class="ltr" required><div class="err">يرجى كتابة رقم السجل التجاري أو بطاقة المقاول</div></div>
+<div class="fld"><label>الباقة المختارة</label><select id="pack" required><option value="">اختاري الباقة</option><option>8 ساعات في الشهر: 5000 دج</option><option>15 ساعة في الشهر: 10000 دج</option><option>30 ساعة في الشهر: 23000 دج</option></select><div class="err">يرجى اختيار الباقة</div></div>
+<div class="fld"><label>الأيام والأوقات المفضلة</label><input id="times" required><div class="err">يرجى كتابة الأيام والأوقات المفضلة</div></div>
+
+<h2 style="margin-top:26px">بنود الاتفاق <span class="tag">كلها إجبارية</span></h2>
+<ol class="t">
+<li>لا نقبل التخصصات المتعلقة بالمساج ولا أي ممارسات طاقية.</li>
+<li>يجب أن يكون لديكِ سجل تجاري أو بطاقة مقاول ساري المفعول.</li>
+<li>الالتزام بالوقت المحدد، والحضور إلى الأكاديمية في الموعد فقط.</li>
+<li>الحفاظ على المكتب وكل التفاصيل الموجودة بالاستوديو، وفي حال الكسر أو التلف تعوّضين الأكاديمية بالكامل بسعره.</li>
+<li>عدم التدخل في الشؤون الإدارية للأكاديمية أو في أي شيء خارج مكتبك.</li>
+<li>ممنوع إحضار مرافق أو أطفال.</li>
+<li>الأكل والمشروبات ممنوعة تماماً، داخل المكتب وخارجه، مع الحفاظ على الهدوء.</li>
+<li>الدفع مسبق قبل بداية كل شهر.</li>
+<li>الساعات غير المستعملة لا تُحوّل إلى الشهر الموالي.</li>
+<li>تأجيل الموعد يكون بإشعار 24 ساعة على الأقل، وإلا تُحسب الساعات.</li>
+<li>ممنوع تأجير المكتب أو مشاركته مع غيرك.</li>
+<li>من حق الأكاديمية إيقاف الاتفاق عند مخالفة أي بند، دون استرجاع المبلغ المدفوع.</li>
+<li>المحتوى الذي تقدمينه داخل المكتب مسؤوليتكِ وحدكِ.</li>
+</ol>
+<label class="chk"><input type="checkbox" id="agree" required><span>قرأتُ كل البنود وأوافق عليها.</span></label>
+<div class="fld" id="agreeF"><div class="err">يجب الموافقة على البنود</div></div>
+
+<div class="fld"><label>التوقيع: اكتبي اسمك الكامل كما كتبتِه أعلاه</label><input id="sign" required><div class="err" id="signErr">الاسم يجب أن يطابق الاسم المكتوب أعلاه</div></div>
+<button type="submit" id="btn">أوافق وأوقّع</button>
+</form></div>
+
+<div class="card ok" id="ok"><h2>تم استلام اتفاقك ✅</h2><p>سيتواصل معكِ فريق الأكاديمية على واتساب لتأكيد الحجز.</p></div>
+
+<div class="card coach"><h2>الكوتش دنيا</h2>
+<span class="pill">لايف كوتش</span><span class="pill">الوعي وإدارة الأعمال</span><span class="pill">أول أكاديمية للنساء فقط في الجزائر</span>
+<p style="margin-top:12px">أرافقكِ في رحلتك نحو الوعي الذاتي والتشافي والتحرر الداخلي، لتستعيدي توازنك وتفهمي ذاتك وتبني حياة منسجمة وواضحة، فالوعي هو البوصلة الحقيقية لحياة ومشاريع ناجحة ومستقرة.</p>
+<p style="margin-top:8px">على مدار سنوات من العمل طوّرتُ منهجاً يجمع بين العلم والخبرة والتجربة، ويصل المعرفة بالتطبيق العملي عبر تفاعل عميق وممارسة واعية، في مساحة آمنة تحتضن المرأة في نموّها الشخصي والمهني.</p></div>
+</div>
+<script>
+var HOOK="https://script.google.com/macros/s/AKfycbzJV4Q2YU5JGQsc0P3OgRFLt0siEEMtrZmQ6nH5Ex7zR362QPl8jxb7AvLgBuW-CFD20w/exec";
+var $=function(i){return document.getElementById(i)};
+function bad(el,on){var p=el.closest('.fld');if(p)p.classList.toggle('bad',on)}
+$('f').addEventListener('submit',function(e){
+e.preventDefault();var ok=true;
+var ids=['name','phone','email','wilaya','address','field','registry','pack','times','sign'];
+ids.forEach(function(i){var el=$(i),v=el.value.trim(),g=v.length>0;
+if(i=='name')g=v.length>=2;
+if(i=='phone')g=/^[0-9+\s]{8,25}$/.test(v);
+if(i=='email')g=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v);
+if(i=='address')g=v.length>=5;
+if(i=='sign')g=v.length>0&&v.replace(/\s+/g,' ')===$('name').value.trim().replace(/\s+/g,' ');
+bad(el,!g);if(!g)ok=false});
+var a=$('agree').checked;bad($('agreeF'),!a);if(!a)ok=false;
+if(!ok){var f=document.querySelector('.bad');if(f)f.scrollIntoView({behavior:'smooth',block:'center'});return}
+var d={name:$('name').value.trim(),phone:$('phone').value.trim(),email:$('email').value.trim(),wilaya:$('wilaya').value.trim(),address:$('address').value.trim(),field:$('field').value.trim(),registry:$('registry').value.trim(),pack:$('pack').value,times:$('times').value.trim(),signature:$('sign').value.trim(),agreed:'نعم'};
+$('btn').disabled=true;$('btn').textContent='جاري الإرسال...';
+fetch(HOOK,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)}).then(function(){
+$('formArea').style.display='none';$('ok').style.display='block';window.scrollTo(0,0)}).catch(function(){
+$('btn').disabled=false;$('btn').textContent='أوافق وأوقّع';alert('تعذّر الإرسال، حاولي مرة أخرى.')});
+});
+</script>
+</body></html>
